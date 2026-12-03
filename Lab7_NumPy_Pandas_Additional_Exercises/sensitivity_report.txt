@@ -1,0 +1,11 @@
+STATISTICAL ROBUSTNESS AND SENSITIVITY ANALYSIS
+Student: Sabariaga
+Student ID: TUPM-26-1862
+Random Seed: 261862
+Selected Features: Feature_140, Feature_017, Feature_109, Feature_277, Feature_408
+Bootstrap Repetitions: 220
+Largest Change in Mean Difference: 0.264985
+Features with Changed Difference Sign: None
+Features with Changed Ranking: None
+Reproducibility Verified: True
+Interpretation: The two preprocessing methods can produce different group mean differences. The confidence intervals help show how much the estimates vary across repeated samples. A changed rank or sign means the comparison depends on the missing-value strategy.
